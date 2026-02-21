@@ -159,7 +159,7 @@ The following dashboard summarizes portfolio-level default exposure and demograp
 
 Credit Risk Overview Dashboard
 
-[Credit Risk Dashboard](reports\credit_risk_overview.png)
+[Credit Risk Dashboard](reports/credit_risk_overview.png)
 
 [View Dashboard (PDF)](bi/Credit_Risk_Overview.pdf)
 
