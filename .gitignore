@@ -1,0 +1,21 @@
+#Python
+__pycache__/
+*.pyc
+*.pyo
+*pyd
+*.sqkite3
+
+#Jupyter
+.ipynb_checkpoints/
+
+#Virtual enviroment
+venv/
+env/
+.venv/
+
+#OS files
+.DS_Store
+
+#IDE
+.vscode/
+.idea/
